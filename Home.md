@@ -1,1 +1,1 @@
-Welcome to the hpdays wiki!
+- [コミットメッセージの書き方](https://github.com/djkazunoko/hpdays/wiki/Commit-Message-Format)

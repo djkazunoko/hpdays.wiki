@@ -1,1 +1,2 @@
 - [コミットメッセージの書き方](https://github.com/djkazunoko/hpdays/wiki/Commit-Message-Format)
+- [ブランチの命名規則](https://github.com/djkazunoko/hpdays/wiki/Branch-Naming-Rules)
